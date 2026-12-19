@@ -1,6 +1,7 @@
 # Luma Rush
 
-[**Jouer sur GitHub Pages**](https://pierre-yves-cmd.github.io/HSG-bubu-dangerous/) · [Conception](docs/design.md) · [Versions](CHANGELOG.md)
+[Télécharger le jeu autonome](https://github.com/pierre-yves-cmd/HSG-bubu-dangerous/raw/refs/heads/main/LumaRush.html) et ouvrir le fichier dans un navigateur.
+[**Adresse prévue pour GitHub Pages**](https://pierre-yves-cmd.github.io/HSG-bubu-dangerous/) · [Conception](docs/design.md) · [Versions](CHANGELOG.md)
 
 ![Luma et Pip](docs/home.jpg)
 
