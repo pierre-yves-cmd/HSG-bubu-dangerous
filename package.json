@@ -1,1 +1,6 @@
-{"type":"module","scripts":{"test":"node tests/route.mjs"}}
+{
+  "type": "module",
+  "scripts": {
+    "test": "node tests/route.mjs"
+  }
+}
